@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" role="img" aria-label="A stack of books"><ellipse cx="110" cy="136" rx="80" ry="8" fill="#26262C"/>
+<rect x="46" y="108" width="128" height="22" rx="4" fill="#3A3A42"/><rect x="58" y="86" width="108" height="22" rx="4" fill="#9898A3"/><rect x="50" y="64" width="116" height="22" rx="4" fill="#F5A524"/>
+<path d="M62 116 h104 M70 94 h88 M62 72 h96" stroke="#0B0B0C" stroke-opacity=".25" stroke-width="3"/>
+<g transform="rotate(-12 120 40)"><rect x="70" y="30" width="96" height="22" rx="4" fill="#3DBE84"/></g>
+<path d="M176 30 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" fill="#F5A524"/><circle cx="40" cy="44" r="4" fill="#9898A3"/></svg>

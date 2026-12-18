@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" role="img" aria-labelledby="t"><title id="t">An open book with a path of milestones rising towards a graduation cap</title>
+<defs><radialGradient id="g" cx=".5" cy=".42" r=".42"><stop offset="0" stop-color="#F5A524" stop-opacity=".18"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></radialGradient></defs>
+<rect width="560" height="600" fill="url(#g)"/>
+<g opacity=".5" fill="#2A2A30"><circle cx="60" cy="80" r="2"/><circle cx="500" cy="120" r="2"/><circle cx="90" cy="420" r="2"/><circle cx="470" cy="470" r="2"/><circle cx="300" cy="40" r="2"/></g>
+<!-- path -->
+<path d="M120 470 C 180 400, 140 340, 230 300 S 330 220, 300 160 S 380 90, 420 80" stroke="#F5A524" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" fill="none"/>
+<g><circle cx="120" cy="470" r="14" fill="#3DBE84"/><path d="M114 470 l4 4 8 -9" stroke="#0B0B0C" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g><circle cx="230" cy="300" r="14" fill="#3DBE84"/><path d="M224 300 l4 4 8 -9" stroke="#0B0B0C" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g><circle cx="300" cy="160" r="16" fill="#131316" stroke="#F5A524" stroke-width="4"/><circle cx="300" cy="160" r="5" fill="#F5A524"/></g>
+<!-- cap -->
+<g transform="translate(372 38)"><path d="M0 40 l48 -20 48 20 -48 20z" fill="#F4F4F5"/><path d="M20 48 v20 c0 8 56 8 56 0 v-20 l-28 12z" fill="#D9D9DE"/><path d="M90 42 v24" stroke="#F5A524" stroke-width="3"/><circle cx="90" cy="68" r="5" fill="#F5A524"/></g>
+<!-- labels -->
+<g font-family="Inter,system-ui,sans-serif" font-size="14"><rect x="146" y="452" width="120" height="34" rx="17" fill="#131316" stroke="#2A2A30"/><text x="166" y="474" fill="#D9D9DE">Pick your board</text>
+<rect x="256" y="282" width="128" height="34" rx="17" fill="#131316" stroke="#2A2A30"/><text x="274" y="304" fill="#D9D9DE">Study chapters</text>
+<rect x="326" y="142" width="104" height="34" rx="17" fill="#131316" stroke="#F5A524" stroke-opacity=".5"/><text x="346" y="164" fill="#F4F4F5">Ace exams</text></g>
+<!-- book -->
+<g transform="translate(120 500)"><path d="M0 20 C 60 0, 120 0, 160 22 C 200 0, 260 0, 320 20 V 90 C 260 70, 200 70, 160 92 C 120 70, 60 70, 0 90z" fill="#26262C"/>
+<path d="M12 26 C 64 10, 116 10, 154 30 V 82 C 116 64, 64 64, 12 80z" fill="#D9D9DE"/><path d="M308 26 C 256 10, 204 10, 166 30 V 82 C 204 64, 256 64, 308 80z" fill="#F4F4F5"/>
+<g stroke="#9898A3" stroke-width="3" stroke-linecap="round"><path d="M34 34 q40 -10 100 4 M34 48 q40 -10 100 4 M34 62 q40 -10 70 2"/><path d="M186 38 q60 -14 100 -4 M186 52 q60 -14 100 -4 M186 66 q40 -10 70 -4"/></g></g>
+</svg>

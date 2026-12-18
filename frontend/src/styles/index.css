@@ -1,0 +1,127 @@
+@import 'tailwindcss';
+
+/*
+ * Learnora design tokens — see docs/ARCHITECTURE.md §7.
+ * Every colour in the UI comes from here; components never use raw hex.
+ */
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Noto Sans',
+    'Noto Sans Devanagari', sans-serif;
+
+  /* Dark theme: black & grey neutrals with one warm amber accent. */
+  --color-fg: #f4f4f5;
+  --color-canvas: #0b0b0c;
+  --color-surface: #131316;
+  --color-raised: #1c1c20;
+  --color-line: #2a2a30;
+  --color-ink: #d9d9de;
+  --color-muted: #9898a3;
+
+  /* accent (amber) — on dark, higher numbers are lighter and used for text */
+  --color-brand-50: #221a0c;
+  --color-brand-100: #3a2b10;
+  --color-brand-200: #6b4c16;
+  --color-brand-500: #f5a524;
+  --color-brand-600: #f7b54a;
+  --color-brand-700: #fac975;
+
+  --color-gold-50: #211f10;
+  --color-gold-100: #343012;
+  --color-gold-400: #e9c95c;
+  --color-gold-500: #ddb330;
+
+  /* success / progress / verified */
+  --color-leaf-50: #0e2018;
+  --color-leaf-100: #163326;
+  --color-leaf-500: #3dbe84;
+  --color-leaf-600: #5bcb97;
+  --color-leaf-700: #86dcb3;
+
+  --color-warn-50: #261c08;
+  --color-warn-600: #f2b84b;
+  --color-danger-50: #2a1215;
+  --color-danger-600: #f47a80;
+
+  --radius-card: 1rem;
+  --radius-panel: 1.5rem;
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.35);
+  --shadow-raised: 0 16px 40px -16px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(255 255 255 / 0.04);
+
+  --animate-shimmer: shimmer 1.4s ease-in-out infinite;
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+}
+
+@layer base {
+  /* Let grid items shrink below their content width so nothing spills off small phones. */
+  .grid > * {
+    min-width: 0;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1, h2, h3, h4 {
+    @apply text-fg;
+    letter-spacing: -0.02em;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--color-brand-200);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Reading typography for notes, explanations and questions. */
+@layer components {
+  .prose-learnora {
+    @apply text-[16px] leading-[1.75] text-ink;
+  }
+  .prose-learnora > * + * {
+    margin-top: 1em;
+  }
+  .prose-learnora h1, .prose-learnora h2, .prose-learnora h3 {
+    @apply font-semibold text-fg;
+    margin-top: 1.6em;
+    line-height: 1.3;
+  }
+  .prose-learnora h1 { font-size: 1.6rem; }
+  .prose-learnora h2 { font-size: 1.3rem; }
+  .prose-learnora h3 { font-size: 1.1rem; }
+  .prose-learnora > :first-child { margin-top: 0; }
+  .prose-learnora a { @apply text-brand-600 underline underline-offset-2; }
+  .prose-learnora strong { @apply font-semibold text-fg; }
+  .prose-learnora ul { list-style: disc; padding-left: 1.4em; }
+  .prose-learnora ol { list-style: decimal; padding-left: 1.4em; }
+  .prose-learnora li + li { margin-top: 0.35em; }
+  .prose-learnora code { @apply rounded bg-raised px-1.5 py-0.5 text-[0.9em]; }
+  .prose-learnora pre { @apply overflow-x-auto rounded-xl border border-line bg-raised p-4; }
+  .prose-learnora blockquote { @apply border-l-2 border-brand-500 pl-4 text-muted; }
+  .prose-learnora img { @apply max-w-full rounded-xl border border-line; }
+  .prose-learnora table { @apply w-full border-collapse overflow-hidden text-sm; display: block; overflow-x: auto; }
+  .prose-learnora th { @apply border border-line bg-raised px-3 py-2 text-left font-semibold text-fg; }
+  .prose-learnora td { @apply border border-line px-3 py-2; }
+  .prose-learnora hr { @apply border-line; }
+}

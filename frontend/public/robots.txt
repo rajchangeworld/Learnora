@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /exam
+Disallow: /admin
+Disallow: /settings

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="A microscope, a globe and a ruler"><rect width="320" height="180" rx="16" fill="#18181C"/><circle cx="80" cy="50" r="60" fill="#F5A524" opacity=".07"/>
+<g><circle cx="104" cy="88" r="44" fill="#26262C"/><circle cx="104" cy="88" r="38" fill="#3DBE84" opacity=".85"/>
+<path d="M80 66 q12 6 10 18 q-2 10 10 14 q10 4 6 18 M118 56 q-6 10 4 16 q10 6 16 2" stroke="#0B0B0C" stroke-opacity=".35" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M58 88 a46 46 0 0 0 92 0" stroke="#9898A3" stroke-width="4" fill="none"/><rect x="100" y="132" width="8" height="20" fill="#9898A3"/><rect x="82" y="150" width="44" height="8" rx="4" fill="#9898A3"/></g>
+<g><rect x="208" y="146" width="80" height="12" rx="6" fill="#D9D9DE"/><rect x="228" y="124" width="12" height="24" fill="#9898A3"/>
+<path d="M232 128 C214 116 214 84 238 70" stroke="#D9D9DE" stroke-width="10" fill="none" stroke-linecap="round"/>
+<rect x="236" y="38" width="18" height="52" rx="5" fill="#F5A524" transform="rotate(-25 245 64)"/><rect x="246" y="96" width="34" height="8" rx="4" fill="#3A3A42"/></g>
+<g transform="rotate(-12 160 40)"><rect x="140" y="26" width="110" height="20" rx="3" fill="#F2B84B"/><path d="M150 26v8 M160 26v12 M170 26v8 M180 26v12 M190 26v8 M200 26v12 M210 26v8 M220 26v12 M230 26v8 M240 26v12" stroke="#0B0B0C" stroke-opacity=".5" stroke-width="2"/></g></svg>

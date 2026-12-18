@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="t"><title id="t">A student studying at a desk with a laptop, books and progress cards</title>
+<defs>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A524" stop-opacity=".22"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26262D"/><stop offset="1" stop-color="#1A1A1F"/></linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98B62"/><stop offset="1" stop-color="#B07450"/></linearGradient>
+</defs>
+<circle cx="330" cy="250" r="210" fill="#18181C"/>
+<circle cx="330" cy="250" r="210" fill="url(#glow)"/>
+<g stroke="#2A2A30" stroke-width="1.5" fill="none" stroke-dasharray="3 7"><circle cx="330" cy="250" r="240"/></g>
+<!-- lamp -->
+<path d="M470 360 L470 250 L520 200" stroke="#3A3A42" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M500 180 l52 22 -22 40z" fill="#F5A524"/>
+<path d="M528 238 L470 360 L560 360z" fill="#F5A524" opacity=".07"/>
+<rect x="446" y="356" width="48" height="10" rx="5" fill="#3A3A42"/>
+<!-- desk -->
+<rect x="70" y="366" width="520" height="16" rx="8" fill="#2E2E35"/>
+<rect x="100" y="382" width="12" height="110" rx="4" fill="#26262C"/><rect x="548" y="382" width="12" height="110" rx="4" fill="#26262C"/>
+<!-- books -->
+<rect x="96" y="334" width="120" height="16" rx="3" fill="#3DBE84"/>
+<rect x="104" y="318" width="104" height="16" rx="3" fill="#F5A524"/>
+<rect x="90" y="350" width="132" height="16" rx="3" fill="#9898A3"/>
+<rect x="112" y="302" width="88" height="16" rx="3" fill="#D9D9DE"/>
+<path d="M112 306 h88 M104 322 h104 M96 338 h120" stroke="#0B0B0C" stroke-opacity=".25" stroke-width="2"/>
+<!-- person -->
+<path d="M250 366 C250 300 270 268 320 262 C370 268 392 300 392 366z" fill="#F5A524"/>
+<path d="M300 262 h40 v14 c0 10 -40 10 -40 0z" fill="#B07450"/>
+<rect x="302" y="232" width="36" height="40" rx="12" fill="url(#skin)"/>
+<circle cx="320" cy="212" r="36" fill="url(#skin)"/>
+<path d="M284 206 C284 176 304 166 322 166 C346 166 358 182 356 206 C346 194 322 190 300 198 C294 200 288 204 284 206z" fill="#141416"/>
+<path d="M286 204 C282 214 284 226 290 232" stroke="#141416" stroke-width="7" stroke-linecap="round" fill="none"/>
+<circle cx="307" cy="214" r="3" fill="#141416"/><circle cx="333" cy="214" r="3" fill="#141416"/>
+<path d="M312 230 q8 6 16 0" stroke="#7A4A30" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<!-- arms -->
+<path d="M268 318 C258 338 270 356 300 358 L330 358" stroke="#F5A524" stroke-width="22" stroke-linecap="round" fill="none"/>
+<path d="M374 318 C384 338 372 356 344 358" stroke="#F5A524" stroke-width="22" stroke-linecap="round" fill="none"/>
+<!-- laptop -->
+<path d="M250 366 L270 290 L420 290 L438 366z" fill="#3A3A42"/>
+<path d="M262 362 L280 296 L412 296 L428 362z" fill="url(#screen)"/>
+<rect x="335" y="319" width="22" height="22" rx="6" fill="#F4F4F5"/>
+<path d="M341 324 v11 h7" stroke="#0B0B0C" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="352" cy="325" r="2" fill="#F5A524"/>
+<rect x="232" y="362" width="226" height="8" rx="4" fill="#4A4A52"/>
+<!-- mug & plant -->
+<rect x="486" y="330" width="30" height="36" rx="6" fill="#D9D9DE"/><path d="M516 338 h8 a8 8 0 0 1 0 16 h-8" stroke="#D9D9DE" stroke-width="5" fill="none"/>
+<path d="M498 324 q-4 -10 2 -18 M508 322 q-4 -10 2 -18" stroke="#9898A3" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".6"/>
+<!-- floating card: score -->
+<g transform="translate(40 130)">
+<rect width="168" height="92" rx="16" fill="#131316" stroke="#2A2A30"/>
+<text x="18" y="30" fill="#9898A3" font-family="Inter,system-ui,sans-serif" font-size="12">Chapter test</text>
+<text x="18" y="64" fill="#F4F4F5" font-family="Inter,system-ui,sans-serif" font-size="30" font-weight="700">92%</text>
+<circle cx="132" cy="50" r="20" fill="none" stroke="#2A2A30" stroke-width="6"/>
+<circle cx="132" cy="50" r="20" fill="none" stroke="#3DBE84" stroke-width="6" stroke-dasharray="116 126" stroke-linecap="round" transform="rotate(-90 132 50)"/>
+</g>
+<!-- floating card: chapter progress -->
+<g transform="translate(436 80)">
+<rect width="178" height="96" rx="16" fill="#131316" stroke="#2A2A30"/>
+<text x="18" y="30" fill="#F4F4F5" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Syllabus</text>
+<text x="18" y="48" fill="#9898A3" font-family="Inter,system-ui,sans-serif" font-size="11">8 of 14 chapters</text>
+<rect x="18" y="62" width="142" height="8" rx="4" fill="#26262C"/><rect x="18" y="62" width="82" height="8" rx="4" fill="#F5A524"/>
+</g>
+<!-- floating chip: streak -->
+<g transform="translate(470 420)">
+<rect width="134" height="40" rx="20" fill="#131316" stroke="#2A2A30"/>
+<path d="M24 28 c-6 -4 -6 -12 0 -18 c0 6 6 6 6 12 c0 3 -3 6 -6 6z" fill="#F5A524"/>
+<text x="40" y="25" fill="#F4F4F5" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">5-day streak</text>
+</g>
+<!-- sparkles -->
+<path d="M232 120 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#F5A524"/>
+<path d="M414 210 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#3DBE84"/>
+<circle cx="190" cy="260" r="4" fill="#9898A3"/>
+</svg>
